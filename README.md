@@ -1,7 +1,7 @@
 #AWS DevOps Projects Portfolio  
 
-Hey there, I’m Izzah — a DevOps Engineer with **5 years of hands-on experience** crafting scalable, secure, and automated cloud infrastructures.  
-I build, break, and rebuild — until everything runs smoother through a Jenkins pipeline  
+Hey there, I’m Izzah, a DevSecOps Engineer with **5 years of hands-on experience** crafting scalable, secure, and automated cloud infrastructures.  
+I build, break, and rebuild until everything runs smoother through a Jenkins pipeline  
 
 ---
 
@@ -29,7 +29,7 @@ I build, break, and rebuild — until everything runs smoother through a Jenkins
 ## 🧭 What’s Next  
 - 🔧 Building an **end-to-end AWS DevSecOps pipeline**
 - 📘 Preparing for **AWS Certified DevOps Engineer – Professional**
-- 🌍 Writing DevOps case studies & sharing insights on Medium  
+
 
 ---
 
